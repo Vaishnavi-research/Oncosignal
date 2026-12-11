@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#241d2b">
+  <meta name="description" content="Understand the proposed ONCOSIGNAL clinician dashboard and tiered risk indicators.">
+  <title>Clinician dashboard | ONCOSIGNAL</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar" id="top">
+    <a class="brand" href="index.html" aria-label="ONCOSIGNAL home"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span>ONCOSIGNAL</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="care-gap.html">The problem</a>
+      <a href="product.html">The solution</a>
+      <a href="business.html">The pitch</a>
+      <a href="dashboard.html" aria-current="page">Dashboard</a>
+      <a href="evidence.html">About the innovation</a>
+      <a href="researcher.html">The team</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="page-header" aria-labelledby="dashboard-page-title">
+      <div class="page-header-inner">
+        <h1 class="dashboard-kicker" id="dashboard-page-title">The dashboard</h1>
+        <p>A clear engineering demonstration of LOW, MIDDLE and HIGH prototype alert bands.</p>
+      </div>
+    </section>
+    <section class="dashboard-showcase" id="dashboard" aria-label="Prototype alert band examples">
+      <div class="section-wrap dashboard-layout">
+        <div class="dashboard-intro">
+          <p class="dashboard-demo-tag">Configuration · adjustable alert bands</p>
+          <p class="dashboard-rule">The overall demo level follows the highest valid alert from either <strong>motion sensor (MPU)</strong> or the <strong>temperature sensor</strong>. The MAX30102 red/infrared sensor is signal-only; it does not set this level.</p>
+        </div>
+        <div class="dashboard-gallery">
+          <div class="dashboard-example-row">
+            <article class="dashboard-card state-low">
+              <span class="dashboard-state-key">LOW · DEMO ALERT</span>
+              <h2>No motion or temperature channel crossed its configured threshold.</h2>
+              <p class="dashboard-example">Both motion sensors and temperature read LOW.</p>
+            </article>
+            <figure class="dashboard-image">
+              <img src="assets/images/dashboard-low.png" alt="Prototype dashboard screenshot showing the LOW alert band and sensor readings" loading="lazy">
+              <figcaption>Prototype screen · LOW band</figcaption>
+            </figure>
+          </div>
+          <div class="dashboard-example-row">
+            <article class="dashboard-card state-middle">
+              <span class="dashboard-state-key">MIDDLE · DEMO ALERT</span>
+              <h2>A valid reading entered its configured middle band.</h2>
+              <p class="dashboard-example">MPU-2 reports moderate motion; other shown channels read LOW.</p>
+            </article>
+            <figure class="dashboard-image">
+              <img src="assets/images/dashboard-middle.png" alt="Prototype dashboard screenshot showing the MIDDLE alert band and sensor readings" loading="lazy">
+              <figcaption>Prototype screen · MIDDLE band</figcaption>
+            </figure>
+          </div>
+          <div class="dashboard-example-row">
+            <article class="dashboard-card state-high">
+              <span class="dashboard-state-key">HIGH · DEMO ALERT</span>
+              <h2>A valid reading entered its configured high band.</h2>
+              <p class="dashboard-example">MPU-1 reports high motion; other shown channels read LOW.</p>
+            </article>
+            <figure class="dashboard-image">
+              <img src="assets/images/dashboard-high.png" alt="Prototype dashboard screenshot showing the HIGH alert band and sensor readings" loading="lazy">
+              <figcaption>Prototype screen · HIGH band</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="workflow section-wrap" aria-labelledby="workflow-title">
+      <div class="workflow-head">
+        <h2 id="workflow-title">From signal <em>to follow-up.</em></h2>
+      </div>
+      <div class="workflow-steps">
+        <article><h3>Notice</h3><p>Compare a signal with someone's usual pattern.</p></article>
+        <article><h3>Understand</h3><p>Read it alongside health and treatment context.</p></article>
+        <article><h3>Respond</h3><p>A clinician decides whether to check in.</p></article>
+      </div>
+      <nav class="related-project" aria-label="Continue exploring ONCOSIGNAL">
+        <p>The prototype demonstrates how sensor readings are displayed for review.</p>
+        <a href="evidence.html">Understand the model results →</a>
+      </nav>
+    </section>
+  </main>
+  <footer class="footer">
+    <a class="brand" href="index.html"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span>ONCOSIGNAL</span></a>
+    <p class="footer-disclaimer">Used ChatGPT for website plan with respective pages and Claude for making website.</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
